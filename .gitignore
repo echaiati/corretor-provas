@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Local files
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated outputs
+resultado_correcao*.csv
+resultado_correcao*.xlsx
+relatorio_conferencia*.pdf
+resultado_correcao_pacote*.zip
+espelho_turma*.pdf
